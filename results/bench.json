@@ -1,0 +1,82 @@
+{
+  "adult": {
+    "light": {
+      "what": "Half of the weights removed, the rest at 4 bits",
+      "searched": 186,
+      "final_people": 7453,
+      "accuracy_full": 0.8469,
+      "accuracy_small": 0.8466,
+      "accuracy_routed": 0.8466,
+      "sent_to_full": 0.0,
+      "groups": []
+    },
+    "heavy": {
+      "what": "80% of the weights removed, the rest at 4 bits",
+      "searched": 1053,
+      "final_people": 7453,
+      "accuracy_full": 0.8469,
+      "accuracy_small": 0.8217,
+      "accuracy_routed": 0.8352,
+      "sent_to_full": 0.1697,
+      "groups": [
+        {
+          "group": "workclass = Self-emp-not-inc and occupation = Craft-repair",
+          "people": 113,
+          "full": 0.8496,
+          "small": 0.5133,
+          "p_value": 1e-08
+        },
+        {
+          "group": "workclass = Self-emp-not-inc and hours-per-week <= 40",
+          "people": 319,
+          "full": 0.8401,
+          "small": 0.6991,
+          "p_value": 4.6e-05
+        },
+        {
+          "group": "age > 37 and workclass = Self-emp-not-inc",
+          "people": 397,
+          "full": 0.7758,
+          "small": 0.6373,
+          "p_value": 8.8e-05
+        },
+        {
+          "group": "occupation = Craft-repair and hours-per-week <= 45",
+          "people": 735,
+          "full": 0.8354,
+          "small": 0.766,
+          "p_value": 0.00011
+        },
+        {
+          "group": "education = 9th",
+          "people": 116,
+          "full": 0.9569,
+          "small": 0.8707,
+          "p_value": 0.0034
+        }
+      ]
+    }
+  },
+  "planted": {
+    "0.0": {
+      "runs": 100,
+      "false_alarms": 0,
+      "false_alarms_without_holdout": 24
+    },
+    "0.1": {
+      "runs": 100,
+      "reported_something": 7,
+      "found_planted": 7
+    },
+    "0.2": {
+      "runs": 100,
+      "reported_something": 73,
+      "found_planted": 73
+    },
+    "0.3": {
+      "runs": 100,
+      "reported_something": 98,
+      "found_planted": 98
+    }
+  }
+}
