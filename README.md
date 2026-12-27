@@ -80,9 +80,7 @@ Then use the rules while serving:
 from sliceharm.router import Router
 
 router = Router.load("router.json")
-model = (
-    full_model if router.needs_full_model({"language": "hi", "topic": "billing"}) else small_model
-)
+model = full_model if router.needs_full_model({"language": "hi", "topic": "billing"}) else small_model
 ```
 
 ## How it works
